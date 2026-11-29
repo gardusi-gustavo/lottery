@@ -1,6 +1,6 @@
-# dashboard-lottery
+# lottery
 
-Lottery statistics. Static GitHub Pages site. Data is checked out from `gardusi-gustavo/database-lottery` at build time; there is no runtime CORS call.
+Lottery statistics. Static GitHub Pages site. Data lives in this repository under `data/`; there is no runtime CORS call.
 
 ## Repository facts
 
@@ -13,6 +13,6 @@ Lottery statistics. Static GitHub Pages site. Data is checked out from `gardusi-
 ## Build
 
 ```bash
-python3 scripts/build.py --database ../database --out dist
+python3 scripts/build.py --database . --out dist
 ```
 

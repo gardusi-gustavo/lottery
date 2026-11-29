@@ -1,4 +1,4 @@
-# dashboard-lottery docs
+# lottery docs
 
 - [Data](data.md)
 - [Repository bootstrap](runbooks/repository-bootstrap.md)
